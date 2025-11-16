@@ -1,0 +1,36 @@
+### listar usuarios
+GET http://localhost:8080/Users
+
+###
+
+### Buscar por ID
+
+GET http://localhost:8080/Users/1
+
+###
+
+### Criar um novo ususario
+
+POST http://localhost:8080/Users
+Content-Type: application/json
+
+{
+  "nome": "Carlos Vinicius",
+  "email": "carlos83@gmail.com"
+}
+
+###
+
+### Atualizar por ID
+
+PUT http://localhost:8080/Users/1
+Content-Type: application/json
+
+{
+  "nome": "Carlos Atualizado",
+  "email": "carlos.updated@example.com"
+}
+
+###
+
+### DELETAR UM USER POR ID
